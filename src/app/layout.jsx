@@ -19,8 +19,8 @@ const nunitoSans = Nunito_Sans({
 });
 
 export const metadata = {
-  title: "D&O Admin Panel",
-  description: "D&O Owner Access Administration Panel",
+  title: "GPS Tracker Dashboard",
+  description: "Real-time GPS tracking and location monitoring system",
 };
 
 export default function RootLayout({ children }) {

@@ -2,27 +2,35 @@
 
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { LayoutDashboard, Map, Settings, ChevronLeft } from 'lucide-react'
+import { LayoutDashboard, Map, Settings, ChevronLeft, MapPin, Activity, Navigation, Clock } from 'lucide-react'
 
 // Navigation configuration
 const navigationGroups = [
   {
-    title: 'GPS',
+    title: 'GPS Tracking',
     items: [
       {
         name: 'Dashboard',
         href: '/dashboard',
-        icon: LayoutDashboard
+        icon: LayoutDashboard,
+        description: 'Overview and current status'
       },
       {
-        name: 'Map',
+        name: 'Live Map',
         href: '/map',
-        icon: Map
-      },
+        icon: Map,
+        description: 'Real-time location tracking'
+      }
+    ]
+  },
+  {
+    title: 'Management',
+    items: [
       {
         name: 'Settings',
         href: '/settings',
-        icon: Settings
+        icon: Settings,
+        description: 'System configuration'
       }
     ]
   }
