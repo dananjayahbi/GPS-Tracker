@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs\\gps-parser-audit.json",
+    "files": [
+        {
+            "date": 1757584131530,
+            "name": "logs\\gps-parser-2025-09-11.log",
+            "hash": "2f9d8a69dd0635f95b1e3c62cb122357490c49f9062eadc868630611656b3622"
+        }
+    ],
+    "hashType": "sha256"
+}

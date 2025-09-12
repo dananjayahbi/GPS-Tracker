@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "logs\\tcp-server-audit.json",
+    "files": [
+        {
+            "date": 1757584131532,
+            "name": "logs\\tcp-server-2025-09-11.log",
+            "hash": "557acb8016a2b05b467013583054e43d6baba17e8dfba10a6f95198da6b712c8"
+        }
+    ],
+    "hashType": "sha256"
+}

@@ -1,0 +1,1 @@
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:23:50","usage":88.74408824233716}

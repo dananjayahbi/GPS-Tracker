@@ -11,9 +11,11 @@ import systemRoutes from './routes/system.js';
 import deviceRoutes from './routes/devices.js';
 
 class ApiServer {
-  constructor(locationStorage) {
+  constructor(locationStorage, diagnostics = null, webSocketServer = null) {
     this.app = express();
     this.locationStorage = locationStorage;
+    this.diagnostics = diagnostics;
+    this.webSocketServer = webSocketServer;
     this.server = null;
     this.setupMiddleware();
     this.setupRoutes();
@@ -24,6 +26,11 @@ class ApiServer {
    * Setup middleware
    */
   setupMiddleware() {
+    // Diagnostic middleware (if available)
+    if (this.diagnostics) {
+      this.app.use(this.diagnostics.createExpressMiddleware());
+    }
+
     // Security middleware
     this.app.use(helmet({
       contentSecurityPolicy: {
@@ -94,13 +101,24 @@ class ApiServer {
 
     // Health check endpoint
     this.app.get('/health', (req, res) => {
-      res.json({
-        status: 'healthy',
-        timestamp: new Date().toISOString(),
-        version: process.env.npm_package_version || '1.0.0',
-        environment: config.server.nodeEnv
-      });
+      if (this.diagnostics) {
+        res.json(this.diagnostics.getHealthStatus());
+      } else {
+        res.json({
+          status: 'healthy',
+          timestamp: new Date().toISOString(),
+          version: process.env.npm_package_version || '1.0.0',
+          environment: config.server.nodeEnv
+        });
+      }
     });
+
+    // Diagnostic endpoint
+    if (this.diagnostics) {
+      this.app.get('/diagnostics', (req, res) => {
+        res.json(this.diagnostics.getDiagnostics());
+      });
+    }
 
     // API documentation endpoint
     this.app.get(`${apiPrefix}/docs`, (req, res) => {
@@ -197,7 +215,7 @@ class ApiServer {
             environment: config.server.nodeEnv,
             apiPrefix: config.server.apiPrefix
           });
-          resolve();
+          resolve(this.server); // Return the server instance for WebSocket attachment
         });
 
         this.server.on('error', (error) => {
