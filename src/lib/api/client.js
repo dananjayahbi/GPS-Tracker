@@ -223,7 +223,12 @@ export const apiHelpers = {
       const response = await gpsApi.locations.getLatest(deviceSerial);
       return response.data?.data || null;
     } catch (error) {
-      console.error('Failed to fetch latest location:', error);
+      // Log as warning instead of error for non-critical failures
+      if (error.code === 'NETWORK_ERROR' || error.message === 'Network Error') {
+        console.warn('Cannot connect to location service (fallback to WebSocket data)');
+      } else {
+        console.warn('Failed to fetch latest location (non-critical):', error.message);
+      }
       return null;
     }
   },
@@ -242,11 +247,24 @@ export const apiHelpers = {
         error: null
       };
     } catch (error) {
-      console.error('Failed to fetch location history:', error);
+      // Handle different types of errors more gracefully
+      let errorMessage = 'Failed to fetch location history';
+      
+      if (error.code === 'NETWORK_ERROR' || error.message === 'Network Error') {
+        errorMessage = 'Cannot connect to server. Please check if the backend is running.';
+      } else if (error.response?.status === 404) {
+        errorMessage = 'Location service not found';
+      } else if (error.response?.status >= 500) {
+        errorMessage = 'Server error. Please try again later.';
+      } else if (error.message) {
+        errorMessage = error.message;
+      }
+      
+      console.warn('Location history fetch failed (non-critical):', errorMessage);
       return {
         locations: [],
         pagination: {},
-        error: error.message
+        error: errorMessage
       };
     }
   },

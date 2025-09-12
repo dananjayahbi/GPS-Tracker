@@ -1,1 +1,63 @@
 {"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:23:50","usage":88.74408824233716}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:24:20","usage":89.51117354269293}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:24:50","usage":89.73321189107827}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:25:20","usage":90.06065698549534}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:25:50","usage":90.28344365763546}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:26:20","usage":90.6111560105364}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:26:50","usage":90.83319435892173}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 06:27:19"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 06:27:20"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 06:27:20"}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:27:20","usage":91.1612274220033}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:27:50","usage":91.3832657703886}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:28:20","usage":91.71097812328955}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:28:50","usage":91.93301647167488}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:29:20","usage":92.2607288245758}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"13MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:29:50","usage":92.48276717296113}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 06:30:56"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 06:30:56"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 06:30:56"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 06:30:56"}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"13MB","heapUsed":"12MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:31:26","usage":88.83936782666274}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"14MB","heapUsed":"12MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:31:56","usage":90.0405293183131}
+{"clientCount":1,"clientId":"client_1757638942599_irg4100ob","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 06:32:22"}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"16MB","heapUsed":"14MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:32:26","usage":85.44179097086787}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"16MB","heapUsed":"14MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:32:56","usage":85.83736782362263}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"16MB","heapUsed":"14MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:33:26","usage":86.09019799792785}
+{"clientCount":0,"clientId":"client_1757638942599_irg4100ob","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 06:33:52"}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"16MB","heapUsed":"14MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:33:56","usage":86.86759126645539}
+{"clientCount":1,"clientId":"client_1757639038119_e2i48nxti","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 06:33:58"}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"16MB","heapUsed":"15MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:34:26","usage":93.67573811809889}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"16MB","heapUsed":"15MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:34:56","usage":94.03518625480078}
+{"alert":"HIGH_MEMORY_USAGE","heapTotal":"18MB","heapUsed":"17MB","level":"warn","message":"High memory usage detected","service":"gps-tracker-server","timestamp":"2025-09-12 06:35:26","usage":91.91793996532293}
+{"level":"info","message":"Received SIGINT, starting graceful shutdown...","service":"gps-tracker-server","timestamp":"2025-09-12 06:35:28"}
+{"level":"info","message":"TCP server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 06:35:28"}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 07:55:49"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 07:55:49"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 07:55:49"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 07:55:49"}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 07:56:11"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 07:56:11"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 07:56:11"}

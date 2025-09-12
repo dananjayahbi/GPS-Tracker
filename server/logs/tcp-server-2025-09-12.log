@@ -1,0 +1,5 @@
+{"host":"0.0.0.0","level":"info","message":"TCP server started","port":8080,"service":"tcp-server","timestamp":"2025-09-12 06:30:56"}
+{"level":"info","message":"TCP server closed","service":"tcp-server","timestamp":"2025-09-12 06:35:28"}
+{"level":"info","message":"TCP server stopped","service":"tcp-server","timestamp":"2025-09-12 06:35:28"}
+{"host":"0.0.0.0","level":"info","message":"TCP server started","port":8080,"service":"tcp-server","timestamp":"2025-09-12 07:55:49"}
+{"host":"0.0.0.0","level":"info","message":"TCP server started","port":8080,"service":"tcp-server","timestamp":"2025-09-12 07:56:11"}

@@ -34,6 +34,10 @@ export default function DashboardPage() {
   const latestLocation = realtimeLocation || fallbackLocation;
   const devices = (realtimeDevices && realtimeDevices.length > 0) ? realtimeDevices : fallbackDevices;
 
+  // Dashboard state
+  const [isRealTimeEnabled, setIsRealTimeEnabled] = useState(true);
+  const [refreshInterval, setRefreshInterval] = useState(5000); // 5 seconds default
+  
   // Dashboard statistics
   const [stats, setStats] = useState({
     totalLocations: 0,

@@ -17,8 +17,10 @@ class GpsTrackerServer {
     this.gpsParser = new GpsProtocolParser();
     this.locationStorage = new LocationStorage();
     this.diagnostics = new DiagnosticSystem({
-      logLevel: config.server.nodeEnv === 'development' ? 'debug' : 'info',
-      enableDebugMode: config.server.nodeEnv === 'development',
+      logLevel: config.server.nodeEnv === 'development' ? 'info' : 'warn', // Reduced from 'debug' to 'info'
+      enableDebugMode: false, // Disable debug mode to reduce logging
+      enableMemoryMonitoring: true,
+      enablePerformanceMonitoring: false, // Disable performance monitoring to reduce logs
       logDirectory: './logs'
     });
     this.webSocketServer = new WebSocketServerManager();

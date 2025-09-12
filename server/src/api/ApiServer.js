@@ -68,11 +68,15 @@ class ApiServer {
     });
     this.app.use(limiter);
 
-    // Request logging
+    // Request logging (with OPTIONS filtering to reduce noise)
     if (config.logging.enableRequestLogging) {
       this.app.use(morgan('combined', {
         stream: {
           write: (message) => apiLogger.info(message.trim())
+        },
+        skip: (req, res) => {
+          // Skip logging OPTIONS requests to reduce noise
+          return req.method === 'OPTIONS';
         }
       }));
     }

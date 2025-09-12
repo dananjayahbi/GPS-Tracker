@@ -167,7 +167,7 @@ class DiagnosticSystem {
   startPerformanceMonitoring() {
     setInterval(() => {
       this.collectPerformanceMetrics();
-    }, 30000); // Collect every 30 seconds
+    }, 120000); // Collect every 2 minutes (reduced frequency)
   }
 
   /**
@@ -199,14 +199,20 @@ class DiagnosticSystem {
       this.metrics.system.memoryUsage.shift();
     }
     
-    // Check for memory alerts
+    // Check for memory alerts (reduced threshold and frequency to prevent spam)
     const memoryUsagePercent = (memUsage.heapUsed / memUsage.heapTotal) * 100;
-    if (memoryUsagePercent > 80) {
-      this.triggerAlert('HIGH_MEMORY_USAGE', {
-        usage: memoryUsagePercent,
-        heapUsed: memUsage.heapUsed,
-        heapTotal: memUsage.heapTotal
-      });
+    if (memoryUsagePercent > 95) { // Only alert at 95% usage instead of 80%
+      // Only trigger alert once every 5 minutes to prevent spam
+      const lastAlert = this.lastMemoryAlert || 0;
+      const now = Date.now();
+      if (now - lastAlert > 300000) { // 5 minutes
+        this.triggerAlert('HIGH_MEMORY_USAGE', {
+          usage: memoryUsagePercent,
+          heapUsed: memUsage.heapUsed,
+          heapTotal: memUsage.heapTotal
+        });
+        this.lastMemoryAlert = now;
+      }
     }
   }
 
