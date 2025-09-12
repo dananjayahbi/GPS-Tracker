@@ -16,13 +16,16 @@ export function useWebSocket() {
   const handleConnectionStatus = useCallback((event) => {
     if (!isMountedRef.current) return;
     
+    console.log('WebSocket status change:', event);
     setIsConnected(event.type === 'connected');
     setConnectionStatus(event.type);
     
     if (event.type === 'disconnected' && event.code !== 1000) {
-      setLastError(`Connection lost: ${event.reason || 'Unknown reason'}`);
+      setLastError(`Connection lost: ${event.reason || 'Unknown reason'} (Code: ${event.code})`);
     } else if (event.type === 'connected') {
       setLastError(null);
+    } else if (event.type === 'error') {
+      setLastError(`Connection error: ${event.error?.message || 'WebSocket connection failed'}`);
     }
   }, []);
 

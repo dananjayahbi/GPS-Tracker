@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect } from 'react';
-import { apiClient } from '@/lib/api/client';
+import { gpsApi, apiHelpers } from '@/lib/api/client';
 
 export default function SettingsPage() {
   const [settings, setSettings] = useState({
@@ -50,7 +50,7 @@ export default function SettingsPage() {
   const loadSettings = async () => {
     try {
       setIsLoading(true);
-      const systemSettings = await apiClient.getSystemInfo();
+      const systemSettings = await gpsApi.system.getInfo();
       // Update settings with system data if available
       if (systemSettings) {
         setSettings(prev => ({
@@ -130,7 +130,7 @@ export default function SettingsPage() {
   const exportData = async () => {
     try {
       setIsLoading(true);
-      const data = await apiClient.exportData(settings.exportFormat);
+      const data = await gpsApi.locations.export(settings.exportFormat);
       
       // Create download link
       const blob = new Blob([data], { 

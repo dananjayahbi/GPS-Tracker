@@ -61,3 +61,86 @@
 {"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 07:56:11"}
 {"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 07:56:11"}
 {"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 07:56:11"}
+{"clientCount":1,"clientId":"client_1757644016372_o0genmej1","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 07:56:56"}
+{"level":"info","message":"Received SIGINT, starting graceful shutdown...","service":"gps-tracker-server","timestamp":"2025-09-12 08:02:52"}
+{"level":"info","message":"TCP server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 08:02:52"}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:39:14"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 08:39:14"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 08:39:14"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:39:14"}
+{"clientCount":1,"clientId":"client_1757646584423_v540qzy8n","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:39:44"}
+{"clientCount":2,"clientId":"client_1757646584438_8id564zdr","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:39:44"}
+{"clientCount":1,"clientId":"client_1757646584423_v540qzy8n","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:40:14"}
+{"clientCount":0,"clientId":"client_1757646584438_8id564zdr","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:40:14"}
+{"clientCount":1,"clientId":"client_1757646614828_jgajdcqr1","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:40:14"}
+{"clientCount":0,"clientId":"client_1757646614828_jgajdcqr1","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:40:23"}
+{"level":"info","message":"Received SIGINT, starting graceful shutdown...","service":"gps-tracker-server","timestamp":"2025-09-12 08:41:05"}
+{"level":"info","message":"TCP server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 08:41:05"}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:44:27"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 08:44:27"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 08:44:27"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:44:27"}
+{"clientCount":1,"clientId":"client_1757646893073_sdojkddmw","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:44:53"}
+{"clientCount":2,"clientId":"client_1757646893092_sfjvfvnqa","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:44:53"}
+{"level":"info","message":"Received SIGINT, starting graceful shutdown...","service":"gps-tracker-server","timestamp":"2025-09-12 08:46:31"}
+{"level":"info","message":"TCP server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 08:46:31"}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:48:23"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 08:48:23"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 08:48:23"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:48:23"}
+{"clientCount":1,"clientId":"client_1757647138585_sbdnnfr1h","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:48:58"}
+{"clientCount":2,"clientId":"client_1757647138603_uohihsyvu","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:48:58"}
+{"clientCount":3,"clientId":"client_1757647158425_hyukjhb6t","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:49:18"}
+{"clientCount":2,"clientId":"client_1757647158425_hyukjhb6t","code":1000,"level":"info","message":"WebSocket client disconnected","reason":"Test complete","service":"websocket-server","timestamp":"2025-09-12 08:49:23"}
+{"clientCount":3,"clientId":"client_1757647170692_wvp8hxo6g","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:49:30"}
+{"clientCount":2,"clientId":"client_1757647170692_wvp8hxo6g","code":1000,"level":"info","message":"WebSocket client disconnected","reason":"Test complete","service":"websocket-server","timestamp":"2025-09-12 08:49:35"}
+{"level":"info","message":"Received SIGINT, starting graceful shutdown...","service":"gps-tracker-server","timestamp":"2025-09-12 08:50:21"}
+{"level":"info","message":"TCP server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 08:50:21"}
+{"clientCount":1,"clientId":"client_1757647138585_sbdnnfr1h","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:50:58"}
+{"clientCount":0,"clientId":"client_1757647138603_uohihsyvu","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:50:58"}
+{"level":"info","message":"API server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 08:51:39"}
+{"apiPort":3001,"environment":"development","level":"info","message":"Starting GPS Tracker Server...","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:53:41"}
+{"level":"info","message":"Diagnostic system initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"currentFile":"data\\locations-2025-09-12.json","date":"2025-09-12","level":"info","message":"File rotation","service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"currentFile":"data\\locations-2025-09-12.json","dataDir":"./data","level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"intervalHours":24,"level":"info","message":"Backup interval started","service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"level":"info","message":"Location storage initialized","service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"level":"info","message":"TCP server started","port":8080,"service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"level":"info","message":"API server started","port":3001,"service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"attachedToHttp":true,"level":"info","message":"WebSocket server started","port":null,"service":"websocket-server","timestamp":"2025-09-12 08:53:41"}
+{"attachedToHttpServer":true,"level":"info","message":"WebSocket server started","service":"gps-tracker-server","timestamp":"2025-09-12 08:53:41"}
+{"apiPort":3001,"environment":"development","level":"info","message":"GPS Tracker Server fully started and ready","service":"gps-tracker-server","tcpPort":8080,"timestamp":"2025-09-12 08:53:41"}
+{"clientCount":1,"clientId":"client_1757647424319_1sgnirimv","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:53:44"}
+{"clientCount":2,"clientId":"client_1757647427925_ueg46gdbn","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:53:47"}
+{"clientCount":1,"clientId":"client_1757647427925_ueg46gdbn","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:53:53"}
+{"clientCount":2,"clientId":"client_1757647434016_bx82hrtcl","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:53:54"}
+{"clientCount":1,"clientId":"client_1757647434016_bx82hrtcl","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:54:10"}
+{"clientCount":2,"clientId":"client_1757647451538_1bz2za4yl","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:54:11"}
+{"clientCount":3,"clientId":"client_1757647451555_cs7014zoe","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:54:11"}
+{"clientCount":2,"clientId":"client_1757647451538_1bz2za4yl","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:54:12"}
+{"clientCount":1,"clientId":"client_1757647451555_cs7014zoe","code":1001,"level":"info","message":"WebSocket client disconnected","reason":"","service":"websocket-server","timestamp":"2025-09-12 08:54:12"}
+{"clientCount":2,"clientId":"client_1757647453302_lr5jzfuzm","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:54:13"}
+{"clientCount":3,"clientId":"client_1757647453323_waydpg7qo","level":"info","message":"WebSocket client connected","remoteAddress":"127.0.0.1","service":"websocket-server","timestamp":"2025-09-12 08:54:13"}
+{"level":"info","message":"Received SIGINT, starting graceful shutdown...","service":"gps-tracker-server","timestamp":"2025-09-12 08:58:47"}
+{"level":"info","message":"TCP server stopped","service":"gps-tracker-server","timestamp":"2025-09-12 08:58:47"}

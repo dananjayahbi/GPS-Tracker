@@ -27,7 +27,13 @@ class WebSocketClient {
 
     return new Promise((resolve, reject) => {
       try {
+        // Validate URL format
+        if (!url.startsWith('ws://') && !url.startsWith('wss://')) {
+          throw new Error(`Invalid WebSocket URL format: ${url}`);
+        }
+
         this.log(`Connecting to WebSocket server: ${url}`);
+        this.log(`Browser WebSocket support: ${typeof WebSocket !== 'undefined'}`);
         this.ws = new WebSocket(url);
 
         this.ws.onopen = () => {
@@ -82,7 +88,23 @@ class WebSocketClient {
         };
 
         this.ws.onerror = (error) => {
-          this.log('WebSocket error:', error);
+          this.log('WebSocket error occurred:', error);
+          this.log('WebSocket readyState:', this.ws ? this.ws.readyState : 'no socket');
+          this.log('Connection details:', { url, isConnected: this.isConnected });
+          
+          // Notify connection listeners about error
+          this.connectionListeners.forEach(listener => {
+            try {
+              listener({ 
+                type: 'error', 
+                error: error,
+                timestamp: new Date().toISOString()
+              });
+            } catch (listenerError) {
+              console.error('Error in connection listener:', listenerError);
+            }
+          });
+          
           reject(error);
         };
 

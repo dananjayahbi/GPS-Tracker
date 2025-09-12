@@ -5,6 +5,8 @@ import dynamic from 'next/dynamic';
 import { useLatestLocation, useDevices } from '@/hooks/useGPS';
 import { useWebSocket, useLocationUpdates, useDeviceUpdates, useNotifications } from '@/hooks/useWebSocket';
 import GPSInfoPanel from '@/components/gps/GPSInfoPanel';
+import DeviceConnectionStatus from '@/components/gps/DeviceConnectionStatus';
+import DeviceSetupGuide from '@/components/gps/DeviceSetupGuide';
 
 // Dynamically import the map component to avoid SSR issues
 const GPSMap = dynamic(() => import('@/components/gps/GPSMap'), {
@@ -37,6 +39,7 @@ export default function DashboardPage() {
   // Dashboard state
   const [isRealTimeEnabled, setIsRealTimeEnabled] = useState(true);
   const [refreshInterval, setRefreshInterval] = useState(5000); // 5 seconds default
+  const [showSetupGuide, setShowSetupGuide] = useState(false);
   
   // Dashboard statistics
   const [stats, setStats] = useState({
@@ -77,6 +80,24 @@ export default function DashboardPage() {
             Real-time location tracking and monitoring
           </p>
         </div>
+
+        {/* Device Connection Status */}
+        <DeviceConnectionStatus 
+          className="mb-8"
+          onSetupGuide={() => setShowSetupGuide(true)}
+        />
+
+        {/* Setup Guide Modal */}
+        {showSetupGuide && (
+          <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 p-4">
+            <div className="max-w-4xl w-full max-h-[90vh] overflow-y-auto">
+              <DeviceSetupGuide 
+                isOpen={showSetupGuide}
+                onClose={() => setShowSetupGuide(false)}
+              />
+            </div>
+          </div>
+        )}
 
         {/* Quick Stats */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
